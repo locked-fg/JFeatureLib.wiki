@@ -1,5 +1,3 @@
-![](https://secure.travis-ci.org/locked-fg/JFeatureLib.png?branch=master&foo=.png)
-
 # JFeatureLib #
 
 The aim of **JFeatureLib** is to become a free library providing  reference implementations for
@@ -15,7 +13,7 @@ If you want to know some more about the background and target audience, please [
   * 2013/01/19: [published v1.2.0](https://code.google.com/p/jfeaturelib/downloads/detail?name=JFeatureLib-1.2.0-bin.zip&can=2)
   * 2012/12/13: [published v1.1.0](https://code.google.com/p/jfeaturelib/downloads/detail?name=JFeatureLib-1.1.0-bin.zip&can=2), including a new shape descriptor (SquareModelShapeMatrix). Thanks to Johannes Stadler and Johannes Niedermayer
   * 2012/12/05: added a demo repo for some examples [here](http://demo.jfeaturelib.googlecode.com/git/) or [here](https://code.google.com/p/jfeaturelib/source/browse/?repo=demo)
-  * 2012/11/17: released v1.0.1 as a bug fix release for the Extractor utility. Thanks to New Jersey’s science and technology university
+  * 2012/11/17: released v1.0.1 as a bug fix release for the Extractor utility. Thanks to New Jerseyï¿½s science and technology university
   * 2012/11/12: [We are on Maven](https://oss.sonatype.org/content/groups/public/de/lmu/ifi/dbs/jfeaturelib/JFeatureLib/)
   * 2012/11/10: v1.0.0, fixed wrong package path, extended CLI, ...
   * 2012/11/05: created github mirror
