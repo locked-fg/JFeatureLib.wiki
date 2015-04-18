@@ -52,13 +52,12 @@ A list of the feature descriptor capabilities can be obtained by
 
 Several implementations of features are origininally located in the [LIRE](http://lire.googlecode.com)-Project. JFeatureLib provides wrapper methods/classes so that these features can be extracted like others, too.
 
-----
 
 # Point Detectors
- * [http://svg.dmi.unict.it/iplab/imagej/Plugins/Feature%20Point%20Detectors/Harris/harris.htm Harris Corner Detector]
- * [http://code.google.com/p/jfeaturelib/wiki/Moravec Moravec]
- * [http://code.google.com/p/jfeaturelib/wiki/TrajkovicHedley Trajkovic And Hedley]
- * [http://code.google.com/p/jfeaturelib/wiki/FAST FAST] - ([http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.60.3991&rep=rep1&type=pdf paper]) 
+ * [Harris Corner Detector](http://svg.dmi.unict.it/iplab/imagej/Plugins/Feature%20Point%20Detectors/Harris/harris.htm)
+ * [Moravec](http://code.google.com/p/jfeaturelib/wiki/Moravec)
+ * [Trajkovic And Hedley](http://code.google.com/p/jfeaturelib/wiki/TrajkovicHedley)
+ * [FAST](http://code.google.com/p/jfeaturelib/wiki/FAST) - ([paper](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.60.3991&rep=rep1&type=pdf)) 
 
 # Edge Detectors
   * [http://en.wikipedia.org/wiki/Edge_detection Sobel-Operator] (in edgeDetector.Kernel)
