@@ -2,9 +2,12 @@
 
 Discussions and announcements can be found at the according [Google Group](https://groups.google.com/forum/#!forum/jfeaturelib).
 
-# Development Environment
-Use whatever IDE you desire - just don't check in IDE specific stuff (like classpath in eclipse)
-In order to prevent reinventing the wheel, I rely on [http://rsb.info.nih.gov/ij/index.html ImageJ] which provides several very fast implementations for several image operations. ImageJ sources and Java Docs are not included in the VCS but may be very helpful for your project setting. You can download source and API [http://rsb.info.nih.gov/ij/download.html directly from the ImageJ website]. Or just rely on your IDE's features to download sources and docs via Maven.
+# LIRE
+Unfortunately LIRE is not available in Maven. To get Lire compied together with JFeatureLib, just clone the LIRE Fork from `https://github.com/locked-fg/LIRE` and install it in your local MAVEN repository:
+
+    git clone https://github.com/locked-fg/LIRE.git
+    mvn -Prelease install -DskipTests=true -Dgpg.skip=true
+
 
 # Java Platform
 The minimum required Java version is currently Java 7.
