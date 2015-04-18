@@ -13,12 +13,11 @@ The main ressources to start working with JFeatureLib are:
 
 
 ## How to get support ##
-  * [google group](http://groups.google.com/group/JFeatureLib) code where announcements are posted. This is also a good place if you are seeking help.
-  * [my Google+ profile](https://plus.google.com/107945158062341260943) where you can also contact me
+  * [google group](http://groups.google.com/group/JFeatureLib) where announcements are posted. This is also a good place if you are seeking help.
 
 
 ## Reporting Bugs & Requesting Features ##
-  * If you are experience a reproducible bug or 
+  * If you experience a reproducible bug or 
   * if you are desperately missing a feature or
   * if you know some code to integrate (must be GPL-compatible!)
 Then, please [file an issue](https://github.com/locked-fg/JFeatureLib/issues) in the issue tracker or write a mail/message to the [google group](http://groups.google.com/group/JFeatureLib google group) to share your experience.
