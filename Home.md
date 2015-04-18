@@ -1,5 +1,5 @@
 # JFeatureLib #
-The aim of **JFeatureLib** is to become a free library providing  reference implementations for
+The aim of **JFeatureLib** is to be a free reference library providing implementations for
 [several kinds of image features](FeaturesOverview) and point/region detectors used mainly in the research field of ComputerVision. 
 If you want to know some more about the background and target audience, please [read on here](Background). 
 
