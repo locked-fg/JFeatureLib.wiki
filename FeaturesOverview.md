@@ -1,15 +1,12 @@
-#summary Features and Detectors implemented or planned so far
-#labels Featured
-
-= Image Features =
-  * AutoColorCorrelogram (since v1.2.0) Based on _[http://doi.ieeecomputersociety.org/10.1109/CVPR.1997.609412 Image Indexing Using Color Correlograms]_.
+# Image Features
+  * AutoColorCorrelogram (since v1.2.0) Based on [Image Indexing Using Color Correlograms](http://doi.ieeecomputersociety.org/10.1109/CVPR.1997.609412.
   * CEDD
   * Color Histogram
   * FCTH
   * Fuzzy Histogram 
   * FuzzyOpponentHistogram
   * Gabor
-  * Haralick Texture Features ([http://en.wikipedia.org/wiki/Co-occurrence_matrix Wikipedia], [http://scholar.google.de/scholar?q=Textural+features+for+image+classification Google Scholar])
+  * Haralick Texture Features ([Wikipedia](http://en.wikipedia.org/wiki/Co-occurrence_matrix), [Google Scholar](http://scholar.google.de/scholar?q=Textural+features+for+image+classification))
   * Histograms:
     * Gray-Histogram
     * RGB Histogram, including possibility to only extract Red, Green or Blue histograms
@@ -20,53 +17,50 @@
   * MPEG7EdgeHistogram
   * Statistical Moments. The first 4 statistical moments: Mean, Standard Deviation, Skewneess and Kurtosis
   * OpponentHistorgam
-  * PHoG (Pyramid Histograms of Oriented Gradients) Based on _[http://www.robots.ox.ac.uk/~vgg/publications/2007/Bosch07/ Representing Shape with a Spatial Pyramid Kernel]_.
+  * PHoG (Pyramid Histograms of Oriented Gradients) Based on _[Representing Shape with a Spatial Pyramid Kernel](http://www.robots.ox.ac.uk/~vgg/publications/2007/Bosch07/)_.
   * ReferenceColorSimilarity 
-  * [http://labun.com/imagej-surf/ SURF]
-  * Sift Wrapper for the SIFT binary. The binary can be obtained [http://www.cs.ubc.ca/~lowe/keypoints/ here]
+  * [SURF](http://labun.com/imagej-surf/)
+  * Sift Wrapper for the SIFT binary. The binary can be obtained [here](http://www.cs.ubc.ca/~lowe/keypoints/)
   * Tamura
   * Thumbnail
 
 Some Features support masking. Masking can be used to extract features only from a certain part of the input image.
 A list of the feature descriptor capabilities can be obtained by 
-{{{
-java -cp JFeatureLib-x.x.x-jar-with-dependencies.jar de.lmu.ifi.dbs.jfeaturelib.utils.Extractor --list-capabilities
+`java -cp JFeatureLib-x.x.x-jar-with-dependencies.jar de.lmu.ifi.dbs.jfeaturelib.utils.Extractor --list-capabilities`
 
-AutoColorCorrelogram     : [DOES_8G, DOES_8C, DOES_16, DOES_32, DOES_RGB]
-CEDD                     : [NoChanges, DOES_8G, DOES_8C, DOES_32, DOES_RGB]
-ColorHistogram           : [Masking, NoChanges, DOES_8C, DOES_16, DOES_32, DOES_RGB]
-FCTH                     : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-FuzzyHistogram           : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-FuzzyOpponentHistogram   : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-Gabor                    : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-Haralick                 : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-Histogram                : [Masking, NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-JCD                      : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-LumnanceLayout           : [DOES_8G]
-MPEG7ColorLayout         : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-MPEG7EdgeHistogram       : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-Moments                  : [DOES_8G, DOES_8C, DOES_16, DOES_32, DOES_RGB]
-OpponentHistogram        : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-PHOG                     : [Masking, DOES_8G, DOES_8C, DOES_16, DOES_32]
-ReferenceColorSimilarity : [Masking, NoChanges, DOES_8C, DOES_16, DOES_32, DOES_RGB]
-SURF                     : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-Sift                     : [DOES_8G]
-Tamura                   : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-Thumbnail                : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
-}}}
+	AutoColorCorrelogram     : [DOES_8G, DOES_8C, DOES_16, DOES_32, DOES_RGB]
+	CEDD                     : [NoChanges, DOES_8G, DOES_8C, DOES_32, DOES_RGB]
+	ColorHistogram           : [Masking, NoChanges, DOES_8C, DOES_16, DOES_32, DOES_RGB]
+	FCTH                     : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	FuzzyHistogram           : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	FuzzyOpponentHistogram   : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	Gabor                    : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	Haralick                 : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	Histogram                : [Masking, NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	JCD                      : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	LumnanceLayout           : [DOES_8G]
+	MPEG7ColorLayout         : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	MPEG7EdgeHistogram       : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	Moments                  : [DOES_8G, DOES_8C, DOES_16, DOES_32, DOES_RGB]
+	OpponentHistogram        : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	PHOG                     : [Masking, DOES_8G, DOES_8C, DOES_16, DOES_32]
+	ReferenceColorSimilarity : [Masking, NoChanges, DOES_8C, DOES_16, DOES_32, DOES_RGB]
+	SURF                     : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	Sift                     : [DOES_8G]
+	Tamura                   : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
+	Thumbnail                : [NoChanges, DOES_8G, DOES_8C, DOES_RGB]
 
-Several implementations of features are origininally located in the [http://lire.googlecode.com Lire]-Project. JFeatureLib provides wrapper methods/classes so that these features can be extracted like others, too.
+Several implementations of features are origininally located in the [LIRE](http://lire.googlecode.com)-Project. JFeatureLib provides wrapper methods/classes so that these features can be extracted like others, too.
 
 ----
 
-= Point Detectors =
+# Point Detectors
  * [http://svg.dmi.unict.it/iplab/imagej/Plugins/Feature%20Point%20Detectors/Harris/harris.htm Harris Corner Detector]
  * [http://code.google.com/p/jfeaturelib/wiki/Moravec Moravec]
  * [http://code.google.com/p/jfeaturelib/wiki/TrajkovicHedley Trajkovic And Hedley]
  * [http://code.google.com/p/jfeaturelib/wiki/FAST FAST] - ([http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.60.3991&rep=rep1&type=pdf paper]) 
-----
 
-= Edge Detectors =
+# Edge Detectors
   * [http://en.wikipedia.org/wiki/Edge_detection Sobel-Operator] (in edgeDetector.Kernel)
   * [http://en.wikipedia.org/wiki/Edge_detection Scharr-Operator] (in edgeDetector.Kernel)
   * [http://en.wikipedia.org/wiki/Edge_detection Prewitt-Operator] (in edgeDetector.Kernel)
@@ -77,9 +71,8 @@ Several implementations of features are origininally located in the [http://lire
   * [http://en.wikipedia.org/wiki/Roberts_Cross Roberts-Operator]
   * [http://en.wikipedia.org/wiki/Discrete_Laplace_operator Laplace-Filter] ([http://svg.dmi.unict.it/iplab/imagej/Plugins/Forensics/Filters/PAGINE%20HTML/Laplaciano.html ImageJ Plugin])
   * Derivative of Gaussian ([http://svg.dmi.unict.it/iplab/imagej/Plugins/Edge%20Detectors/Canny/EdgeDetection.htm DroG])
-----
 
-= Shape Features =
+# Shape Features 
 (keep in mind that those only work on binarized images, see issue 15)
   * AdaptiveGridResolution
   * CentroidBoundaryDistance
@@ -90,9 +83,8 @@ Several implementations of features are origininally located in the [http://lire
   * PolygonEvolution
   * Profiles
   * SquareModelShapeMatrix (since v1.1.0) also known as GridDescriptor. Based on _[http://scholar.google.de/scholar?q="Invariant+shape+description+and+measure+of+object+similarity" Invariant shape description and measure of object similarity]_
-----
 
-= Sources for other Features/Detectors =
+# Sources for other Features/Detectors
 Several other features and point detectors are described and evaluated in the following publications:
   * [http://www.dtic.mil/cgi-bin/GetTRDoc?AD=ADA457992&Location=U2&doc=GetTRDoc.pdf Hough transformation]
   * [http://www.springerlink.com/index/16K40W2J465L3521.pdf HIP Histogram Intensity Patches]
