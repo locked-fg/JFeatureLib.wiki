@@ -12,12 +12,11 @@ Within your work, it is recommended to also mention the version you were using. 
 
 # Example
 "Some features in this paper were used from JFeatureLib \cite{Gra2015}."
-{{{
-@ONLINE{Gra2015,
-  author = {Graf, Franz},
-  title = {JFeatureLib},
-  year = {2015},
-  url = {https://github.com/locked-fg/JFeatureLib},
-  note = "[Online; Version <versionNumber>]"
-}
-}}}
+
+	@ONLINE{Gra2015,
+	  author = {Graf, Franz},
+	  title = {JFeatureLib},
+	  year = {2015},
+	  url = {https://github.com/locked-fg/JFeatureLib},
+	  note = "[Online; Version <versionNumber>]"
+	}
