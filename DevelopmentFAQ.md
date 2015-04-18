@@ -1,5 +1,6 @@
 # Contact
-Discussions and announcements can be found at the according [https://groups.google.com/forum/#!forum/jfeaturelib GoogleGroup].
+
+Discussions and announcements can be found at the according [Google Group](https://groups.google.com/forum/#!forum/jfeaturelib).
 
 # Development Environment
 Use whatever IDE you desire - just don't check in IDE specific stuff (like classpath in eclipse)
