@@ -31,7 +31,7 @@ For each new descriptor (e.g a new `GrayLevelHistogram` for a running example), 
   * Try not to use classes from other descriptors! This quickly leads to unmaintainable all-to-all dependencies. Either copy the according class or request to extract a super class which might be put in `de.lmu.dbs.utils`.
   * Use the strictest possible [access modifiers](http://en.wikipedia.org/wiki/Java_syntax#Access_modifiers) for your classes, methods and fields.
   * Never return instances of [classes](http://download.oracle.com/javase/tutorial/java/javaOO/nested.html nested/inner). As they always keep an implicit reference to the surrounding class, you might be producing memory leaks as the outer class cannot be garbage collected as long as the inner class instance lives. If you think you have to return such a class, you should have good reasons ;)
-  * Avoid `System.out.println()` statements but use the [http://download.oracle.com/javase/1.4.2/docs/guide/util/logging/overview.html java logging framework] (examples follow soon).
+  * Avoid `System.out.println()` statements but use the [java logging framework](http://download.oracle.com/javase/1.4.2/docs/guide/util/logging/overview.html).
 
 For documentation purposes, add an entry to the FeaturesOverview page including:
   * Class Name of the class implementing `(Multi)FeatureDescriptor`
