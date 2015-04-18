@@ -1,4 +1,4 @@
-# Motivation
+# Why this libray ...
 ## Efficient Development
 During my diploma thesis, I read about a lot of features descriptors and implemented some of them on my own. Later in my PhD thesis I read (and implemented) even more descriptors - or students of mine implemented yet other descriptors. While you gain quite some knowledge on reimplementing - it also consumes valuable time and you can NEVER be sure if the reimplementation is really the same as the published paper due to lack of test data and the lack of source code.
 
