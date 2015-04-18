@@ -1,29 +1,7 @@
 # JFeatureLib #
-
 The aim of **JFeatureLib** is to become a free library providing  reference implementations for
 [several kinds of image features](FeaturesOverview) and point/region detectors used mainly in the research field of ComputerVision. 
 If you want to know some more about the background and target audience, please [read on here](Background). 
-
-
-## Recent News ##
-  * 2013/07/14: [published v1.4.1](https://code.google.com/p/jfeaturelib/downloads/detail?name=JFeatureLib-1.4.1-bin.zip&can=2)
-  * 2013/05/04: [published v1.3.2](https://code.google.com/p/jfeaturelib/downloads/detail?name=JFeatureLib-1.3.2-bin.zip), fixed dependency to google guava
-  * 2013/02/20: [published v1.3.1](https://code.google.com/p/jfeaturelib/downloads/detail?name=JFeatureLib-1.3.1-bin.zip&can=2), mainly fixed the issues 20 and 29
-  * 2013/02/16: [published v1.3.0](https://code.google.com/p/jfeaturelib/downloads/detail?name=JFeatureLib-1.3.0-bin.zip&can=2), Thanks to Erich Schubert
-  * 2013/01/19: [published v1.2.0](https://code.google.com/p/jfeaturelib/downloads/detail?name=JFeatureLib-1.2.0-bin.zip&can=2)
-  * 2012/12/13: [published v1.1.0](https://code.google.com/p/jfeaturelib/downloads/detail?name=JFeatureLib-1.1.0-bin.zip&can=2), including a new shape descriptor (SquareModelShapeMatrix). Thanks to Johannes Stadler and Johannes Niedermayer
-  * 2012/12/05: added a demo repo for some examples [here](http://demo.jfeaturelib.googlecode.com/git/) or [here](https://code.google.com/p/jfeaturelib/source/browse/?repo=demo)
-  * 2012/11/17: released v1.0.1 as a bug fix release for the Extractor utility. Thanks to New Jersey�s science and technology university
-  * 2012/11/12: [We are on Maven](https://oss.sonatype.org/content/groups/public/de/lmu/ifi/dbs/jfeaturelib/JFeatureLib/)
-  * 2012/11/10: v1.0.0, fixed wrong package path, extended CLI, ...
-  * 2012/11/05: created github mirror
-  * 2012/11/02: released v0.4.0
-  * 2012/10/01: v0.3.0, extended PHoG
-  * 2012/09/29: added shape descriptors provided by Johannes Stadler and Johannes Niedermayer from the LMU munich
-  * 2012/08/30: Added a [HowTo](HowTo) page that also shows how to extract features without coding
-  
-**[more ...](README)**
-
 
 ##Start using JFeatureLib##
 The main ressources to start working with JFeatureLib are:
