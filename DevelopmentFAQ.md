@@ -3,7 +3,7 @@
 Discussions and announcements can be found at the according [Google Group](https://groups.google.com/forum/#!forum/jfeaturelib).
 
 # LIRE
-Unfortunately LIRE is not available in Maven. To get Lire compied together with JFeatureLib, just clone the LIRE Fork from `https://github.com/locked-fg/LIRE` and install it in your local MAVEN repository:
+Unfortunately [LIRE](http://www.semanticmetadata.net/lire/) is not available in Maven. To get Lire compied together with JFeatureLib, just clone the LIRE Fork from `https://github.com/locked-fg/LIRE` and install it in your local MAVEN repository:
 
     git clone https://github.com/locked-fg/LIRE.git
     mvn -Prelease install -DskipTests=true -Dgpg.skip=true
