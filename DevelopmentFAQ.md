@@ -14,13 +14,7 @@ Just hit `Alt+Shift+F` for auto-formating once in a while (especially before che
 
   * 1 Tab should expand to 4 spaces
   * UTF-8 encoding should be used throughout the whole project (Eclipse defaults to your OS-setting)
-  * For loops and conditionals, open the bracket in the same line as the loop/if statement and always use brackets:
-{{{
-if ( foo ) {
- ...
-}
-}}}
-
+  * For loops and conditionals, open the bracket in the same line as the loop/if statement and always use brackets.
 
 # new Image Features
 Image Features should be placed in the package `de.lmu.dbs.features` and must implement `de.lmu.dbs.features.FeatureDescriptor` or extend `de.lmu.dbs.features.FeatureDescriptorAdapter`.
