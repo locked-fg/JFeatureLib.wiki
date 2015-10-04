@@ -13,11 +13,11 @@ Within your work, it is recommended to also mention the version you were using. 
 # Example
 "Some features in this paper were used from JFeatureLib \cite{Gra2015}."
 
-@misc{Gra2015,
-  author       = {Franz Graf},
-  title        = {JFeatureLib v1.6.3},
-  month        = oct,
-  year         = 2015,
-  doi          = {10.5281/zenodo.31793},
-  url          = {http://dx.doi.org/10.5281/zenodo.31793}
-}
+	@misc{Gra2015,
+	  author       = {Franz Graf},
+	  title        = {JFeatureLib v1.6.3},
+	  month        = oct,
+	  year         = 2015,
+	  doi          = {10.5281/zenodo.31793},
+	  url          = {http://dx.doi.org/10.5281/zenodo.31793}
+	}
