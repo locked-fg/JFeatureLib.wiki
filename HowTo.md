@@ -67,6 +67,9 @@ Right after downloading you might only have the JAR files. to get the **jfeature
   * open the JAR with any zip compatible program and extract both properties
   * or call `de.lmu.ifi.dbs.jfeaturelib.utils.Extractor --unpack-properties` which unpacks both files into the current exection directory
 
+# SIFT
+David Lowe - the original creator of SIFT provides binaries of his algorithm at http://www.cs.ubc.ca/~lowe/keypoints/ . JFeatureLib just calls the SIFT binary to extract the features. (I tried to reimplement SIFT years ago but never was able to get close to the results of the binary. With the aim of reproducability of research, I decided to call bin binary instead of some weird reimplementation.) Please download the binary according to your platform and place it into the directory where you call JFeatureLib. If something won't work, you can set the path to the binary manually in the JFeatureLib properties file which you can unpack from the JAR by
+```java -jar JFeatureLib-x.x.x-jar-with-dependencies.jar --unpack-properties ```.
 
 # Demo code
 Some demo code can be found either in the test cases or in the demo-repository that can be found at https://github.com/locked-fg/JFeatureLib-Demo
